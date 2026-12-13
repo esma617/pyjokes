@@ -76,3 +76,8 @@ def forever(
     """
     while True:
         yield get_joke(language, category)
+
+
+def get_custom_joke() -> str:
+    return 'Why do open-source security auditors love virtual environments? Because they keep dependencies isolated!'
+
